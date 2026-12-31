@@ -1,5 +1,11 @@
 # Open CRM
 
+<!-- [2026-12-31 11:58 PM Johnny Chu - Chu Hoàng Anh] README-OWNER-FIRST — khuôn chung cho chủ doanh nghiệp (opensilk-growth docs/README-STANDARD.vi.md); phần kỹ thuật chuyển sang ARCHITECTURE.md -->
+
+**Tiếng Việt** · [English](README.en.md)
+
+_Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ._
+
 <!-- [2026-12-27 07:48 PM Johnny Chu - Chu Hoàng Anh] OWNER-LETTER — lời của chủ dự án đặt đầu README (chủ 2026-12-27): tự chủ mã nguồn, dữ liệu, công nghệ; cam kết hỗ trợ miễn phí 100% -->
 > Mình phát triển bộ mã nguồn open-ketoan, open-cake, open-kiot và hàng chục ứng dụng khác với mong muốn doanh nghiệp có thể **hoàn toàn tự chủ mã nguồn, dữ liệu, công nghệ và sử dụng AI để tùy chỉnh phần mềm theo nhu cầu của mình.**
 >
@@ -9,117 +15,51 @@
 >
 > — **Johnny Chu (Chu Hoàng Anh)** · 📞 0931576886 · ✉️ [hoanganh.itm@gmail.com](mailto:hoanganh.itm@gmail.com)
 
-> I build open-ketoan, open-cake, open-kiot and dozens of other applications so that businesses can **fully own their source code, data and technology, and use AI to customize the software to their own needs.**
->
-> From sales, CRM, inventory and e-invoicing to accounting, everything aims to run automatically, seamlessly and end to end on one unified accounting core.
->
-> If any store or retail chain wants to adopt it, I **COMMIT to 100% free support** — from consulting and installation to updates and changes — until the system runs stably and is usable in real operations.
->
-> — **Johnny Chu (Chu Hoàng Anh)** · 📞 0931576886 · ✉️ [hoanganh.itm@gmail.com](mailto:hoanganh.itm@gmail.com)
+**Plugin CRM mã nguồn mở trên WordPress cho đội bán hàng và chăm sóc khách qua Zalo: quy trình bán, giao việc, hạn xử lý, báo cáo và chiến dịch trên cùng hộp thư của cả đội.**
 
-<!-- opensilk:campaign:start -->
-<p align="center"><a href="https://github.com/hoanganh8389/awesome-kill-saas"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.svg" alt="KILL SAAS NOW. 10 minutes. 90% done. If you want." width="720"></a></p>
+Open CRM chạy cùng [Zalo Brain](https://github.com/hoanganh8389/bizcity-twin-ai) trên website của bạn: Zalo Brain nhận và trả lời tin nhắn, Open CRM là phần việc của cả đội.
 
-**KILL SAAS NOW. 10 minutes. 90% done. If you want.**
+**[Xem Open CRM trên Bizcity.vn](https://bizcity.vn/san-pham/open-crm/)** · **[Bắt đầu sử dụng](#bắt-đầu-sử-dụng)**
 
-**Kill one SaaS. Own your business.**
+> **Hiện trạng (31/12/2026):** đã có mã và giao diện bản build. Repo chưa có bộ kiểm tự động hay phiếu nghiệm thu. Mã nguồn giao diện React chưa công khai: repo có PHP và bản build. Muốn đưa vào dùng thật, liên hệ hỗ trợ trước.
 
-- **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-backend).
+## Khác gì một phần mềm CRM thông thường?
 
-**This repo: Own Your Customer Relationships.**
+Nhiều đội đang chăm khách bằng Zalo cá nhân của từng người: khách nào ai giữ, hẹn gì, đã báo giá chưa đều nằm trong máy của nhân viên. Người nghỉ thì mất khách.
 
-<sub>Kill means ending a subscription by choice, after you migrate, back up and accept the result. Keep your SaaS if it is the right choice.</sub>
-<!-- opensilk:campaign:end -->
+Open CRM đặt công việc của đội lên đúng cuộc trò chuyện Zalo Brain đã lưu trên website của bạn: chuyển giai đoạn, giao người, đặt hạn, xem báo cáo. Dữ liệu nằm trong cơ sở dữ liệu WordPress của bạn; mã PHP theo GPL-2.0-or-later.
 
-<!-- [2026-10-09 Johnny Chu - Chu Hoàng Anh] PHASE-0.96 — README của plugin riêng bizcity-twin-crm (Zalo Brain CRM). -->
+## Chọn cách sử dụng
 
-**Open CRM is the team arm of Zalo Brain.** It turns the conversation ledger that Zalo Brain keeps for every Zalo number into a sales and customer-care operation: pipeline, tasks and handoff, SLA, reports, campaigns and broadcast, B2B accounts, invoices, automated after-sales (Woo recap, CSAT, shipping), email automation, print-ads, service dispatch and the React inbox.
-
-**Author:** Biz Central Brain — Johnny Chu (Chu Hoàng Anh). Bizcity Central Brain, copyright registration certificate No. 8877/2026/QTG.
-
-## Where it lives
-
-| | |
-|---|---|
-| Folder | `wp-content/plugins/bizcity-twin-crm/` — a **separate plugin**, outside `bizcity-twin-ai` (PHASE-0.96, D96-1) |
-| Layout | Flat: `bizcity-twin-crm.php`, `bootstrap.php`, `zalo-brain.json`, `includes/`, `apps/`, `templates/`, `assets/dist/`, `data/`, `manifests/` |
-| Git | `github.com/hoanganh8389/open-crm` (its own repository; only PHP + built dist are published — R-PROD-REPO) |
-| Requires | **Zalo Brain** = `bizcity-twin-ai` (`Requires Plugins`), PHP 7.4, WordPress 6.0. Activated **per site** — single-site or any subsite; never network-wide (`Network: false`) |
-| Licence | **Premium** add-on (1API master tier) |
-| Name | Brand **Open CRM** (was “Zalo Brain CRM” until 2026-11-21, owner decision). Owner, the BizCity trademark, the folder slug `bizcity-twin-crm`, the text domain and the `BizCity_`/`bizcity_` prefix are unchanged. <!-- [2026-11-21 04:08 PM Johnny Chu - Chu Hoàng Anh] BRAND-OPEN-CRM --> |
-| Earlier home (superseded) | `bizcity-twin-ai/plugins/bizcity-twin-crm/` as "BizCity Twin CRM (Inbox Hub)" 0.32.x, a mandatory bundle — until 2026-10-09 |
-
-## How it is loaded
-
-`bizcity-twin-ai` loads the **CRM spine** (`core/crm`, contract `crm-spine@1`) on every request: contacts, inboxes, conversations, messages, attachments, labels, teams and inbox members, archive receipts, magic links, the channel ingestor and outbound dispatcher, the spine REST routes and the spine DB installer. This plugin boots on top at `plugins_loaded@6`:
-
-1. `BizCity_CRM_Spine::register_extension( zalo-brain.json )` — tells the spine which features it brings (`pipeline`, `tasks`, `sla`, `reports`, …). Core code asks `BizCity_CRM_Spine::has( 'pipeline' )` before touching anything that exists only here, and answers `crm_feature_unavailable` when this plugin is absent.
-2. `BizCity_CRM_DB_Installer_Ext` appends its CREATE statements to the spine's single `dbDelta` pass (`bizcity_crm_install_tables`) and runs its migrations on `bizcity_crm_install_migrate`. Own version option `bizcity_crm_ext_db_ver`. Nothing is ever dropped on deactivation.
-3. `BizCity_CRM_REST_Controller extends BizCity_CRM_Spine_REST` registers the extension routes under the shared namespace `bizcity-crm/v1`; the spine registered its own routes at priority 9.
-
-Without Zalo Brain the plugin shows one admin notice and loads nothing. Without this plugin, Zalo Brain still receives, answers, archives and scopes every conversation — only the team features are missing.
-
-## What moved where (PHASE-0.96)
-
-| Stays in Zalo Brain (`core/crm`) | This plugin | Dropped 2026-10-09 (archived in `_archived/PHASE-0.96`, not published) |
+| Cách | Bạn được gì | Trạng thái |
 |---|---|---|
-| ledger tables (15), Repository, ingestor, outbound dispatcher, inbox access + staff policy, contracts (Actor/Authority), channel adapters, magic links + admin-chat grants, Guru per inbox, spine REST, spine installer | pipeline, tasks/handoff/kanban, SLA, reports + AI usage, submissions/lead capture, calendar adapter, CSKH tự động (Woo), campaigns/broadcast/QR/loyalty, B2B + invoices, email automation, print-ads, service dispatch, staff admin REST, React SPA, menu "Open CRM", `/crm/` | PHP AI replier (the cell answers now), CRM rule engine (all automation = bizcity-automation), identity-conflict queue (identity has one source of truth: the cell) |
+| **Open CRM + Zalo Brain** | Hộp thư đội, quy trình bán, giao việc, SLA, báo cáo, chiến dịch, khách B2B, hoá đơn, chăm sóc sau bán | Đã có mã; chưa nghiệm thu |
+| **Chỉ Open CRM** | Kích hoạt và tạo sẵn bảng dữ liệu | **Chưa dùng được để làm việc:** hộp thư, đội và nhận tin Zalo cần Zalo Brain |
+| **Nối Open Kế Toán, sàn bán hàng, vận chuyển, ngân hàng** | Khai kết nối trong màn Kết nối mở rộng | Đã có khai báo; đường kiểm chưa chạy thử với khoá thật |
 
-Design and checklist: `bizcity-twin-ai/core/channel-gateway/docs/PHASE-0.96-ZALO-BRAIN-CRM-SPLIT/` (kept local, not published).
+Bản web song song, chạy riêng và không dùng chung cơ sở dữ liệu: [Open Cake](https://github.com/hoanganh8389/open-cake).
 
-## Rules that apply here
+## Bắt đầu sử dụng
 
-- Never `require` a core file by path (D96-4). Core classes are loaded before this plugin or they are not there at all.
-- Class, table, REST and capability names are unchanged from the bundled era (`BizCity_CRM_*`, `bizcity_crm_*`, `bizcity-crm/v1`, `bizcity_crm_*` caps).
-- All writes go through the Repository + `BizCity_CRM_Event_Emitter` (R-UNIFY); every UI write is a verb button → `ActionSheet` (R-ACTION-SHEET); every flow ≤ 4 steps (R-LEAN-4).
+Cần WordPress 6.0+, PHP 7.4+. Cài [Zalo Brain](https://github.com/hoanganh8389/bizcity-twin-ai) trước, rồi trong thư mục gốc WordPress:
 
-<!-- opensilk:footer:start -->
----
+```bash
+git clone https://github.com/hoanganh8389/open-crm.git wp-content/plugins/bizcity-twin-crm
+```
 
-## [KILL SAAS NOW](https://github.com/hoanganh8389/awesome-kill-saas)
+Tên thư mục phải là `bizcity-twin-crm`. Vào **Plugins**, kích hoạt **Open CRM** cho từng website (không kích hoạt toàn mạng), rồi mở `/crm/`. Tắt plugin không xoá dữ liệu.
 
-**10 minutes. 90% done. If you want.**
+## Tính năng và tiến độ
 
-Kill one SaaS. Own your business.
+- **Đội và công việc:** quy trình bán (pipeline), giao việc và chuyển người, bảng việc, hạn xử lý (SLA), lịch.
+- **Khách và doanh số:** khách B2B, hoá đơn, thu thập khách tiềm năng, chiến dịch và gửi tin hàng loạt, email tự động, in ấn quảng cáo, điều phối dịch vụ.
+- **Theo dõi:** báo cáo, mức dùng AI.
 
-- **Own your customers** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Own your sales** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Own your numbers** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Own your technology** — [Open Backend](https://github.com/hoanganh8389/open-backend).
+Đây là danh sách phần đã có mã trong repo, chưa phải danh sách đã nghiệm thu. Việc còn nợ: [NO-CHUAN-NEN.md](NO-CHUAN-NEN.md).
 
-Start with 90% done. Aim for up to 90% fewer AI tokens.
+## Tìm hiểu thêm và tham gia
 
-Tools of the campaign: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
-
-**[Powered by Open Backend](https://github.com/hoanganh8389/open-backend).**
-
-⭐ [Star Open Backend on GitHub](https://github.com/hoanganh8389/open-backend) · [Report an issue](https://github.com/hoanganh8389/open-crm/issues) — Built in the open by the Open Backend maintainers.
-
-## [Bỏ SaaS chỉ trong 10 phút](https://github.com/hoanganh8389/awesome-kill-saas)
-
-**90% đã xong, nếu bạn muốn.**
-
-Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.
-
-- **Sở hữu khách hàng** — [Open Cake](https://github.com/hoanganh8389/open-cake).
-- **Sở hữu bán hàng** — [Open-Kiot](https://github.com/hoanganh8389/open-kiot) & [Open POS](https://github.com/hoanganh8389/open-pos).
-- **Sở hữu số liệu** — [Open-Kế toán](https://github.com/hoanganh8389/open-ketoan).
-- **Sở hữu công nghệ** — [Open Backend](https://github.com/hoanganh8389/open-backend).
-
-Bắt đầu với 90% đã làm sẵn. Hướng tới giảm đến 90% token AI.
-
-Công cụ của chiến dịch: [Clone Everything](https://github.com/hoanganh8389/clone-everything) · [Excel to Anything](https://github.com/hoanganh8389/excel-to-anything) · [Screenshot to Anything](https://github.com/hoanganh8389/screenshot-to-anything) · [HTML to Anything](https://github.com/hoanganh8389/html-to-anything) · [AgentLess](https://github.com/hoanganh8389/agentless-skill).
-
-**[Powered by Open Backend](https://github.com/hoanganh8389/open-backend).**
-
-⭐ [Star Open Backend trên GitHub](https://github.com/hoanganh8389/open-backend) · [Báo lỗi](https://github.com/hoanganh8389/open-crm/issues) — Được xây dựng công khai bởi nhóm Open Backend.
-<!-- opensilk:footer:end -->
-
-<!-- opensilk:contact:start -->
-**Contact · Liên hệ:** Johnny Chu (Chu Hoàng Anh)
-
-📞 0931576886 · ✉️ [hoanganh.itm@gmail.com](mailto:hoanganh.itm@gmail.com) · [x.com/hlvchu](https://x.com/hlvchu) · [x.com/johnnychubiz](https://x.com/johnnychubiz) · [bizcity.vn](https://bizcity.vn)
-<!-- opensilk:contact:end -->
+- [Kiến trúc và cách nạp](ARCHITECTURE.md) · [Canon xuyên app](CANON-SPINE.md) · [AGENTS.md](AGENTS.md)
+- [Open Kiot](https://github.com/hoanganh8389/open-kiot) · [Open Kế Toán](https://github.com/hoanganh8389/open-ketoan) · [Open Backend](https://github.com/hoanganh8389/open-backend)
+- Góp ý, báo lỗi: [Issues](https://github.com/hoanganh8389/open-crm/issues)
+- Giấy phép GPL-2.0-or-later, không phí bản quyền. 1API của Zalo Hub và dịch vụ theo liên hệ tính phí.
